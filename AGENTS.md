@@ -1,9 +1,22 @@
-<!-- BEGIN:nextjs-agent-rules -->
+# Agent instructions
 
-## This is NOT the Next.js you know
+## Before working
+Read `.planning/README.md`, `PROJECT.md`, `BRAND.md`, `REQUIREMENTS.md`, `DECISIONS.md`, `ARCHITECTURE.md`, `PLAN.md`, `TASKS.md`, and `HANDOFF.md` within `.planning/` (AGENTS.md is at the root). Read ASSETS.md when working with imagery. Inspect the repository and git status. Do not assume documentation proves implementation exists.
 
-This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+## Engineering standards
+- Prefer simple, readable, maintainable code over clever abstractions. Follow existing Next.js conventions and installed versions.
+- Use colocation: keep feature-specific components, styles, hooks, types and tests close to their consumers. Extract shared code only when genuinely useful.
+- Use descriptive names, small focused functions and explicit boundaries. Avoid unnecessary dependencies and premature abstraction.
+- Write useful comments explaining intent, constraints and non-obvious decisions; avoid comments that merely restate code.
+- Preserve accessibility, responsive behavior, image performance and type safety. Never expose secrets or collect real payment or identity data in the demo.
+- Do not invent requirements, silently change approved decisions or implement unapproved scope. Ask when a material decision is unresolved.
 
-This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+## Workflow
+1. Read project context and inspect the working tree.
+2. Select an approved task; mark it active in TASKS.md.
+3. Implement a coherent chunk of work. Run relevant checks using available package scripts; report checks not run or failures.
+4. Update TASKS.md, HANDOFF.md and any affected documentation. Record new approved decisions in DECISIONS.md.
+5. Review the diff and commit coherent, verified progress using a single-line Conventional Commit, e.g. `feat: add room selection`, `fix: correct stay date validation`, `docs: update project handoff`. Do not commit unrelated user changes, secrets or generated build output. Do not push unless requested.
 
-<!-- END:nextjs-agent-rules -->
+## Planning gate
+PLAN.md is intentionally empty until the user approves the implementation plan. Do not populate it or begin feature implementation merely because a proposal exists. During planning, record confirmed requirements and unresolved questions separately.
