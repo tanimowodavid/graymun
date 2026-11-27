@@ -1,6 +1,20 @@
 # Current handoff — 2026-11-27
 
-M4 accepted when the user said "keep going." M5 demo purchase implemented and verified; awaiting milestone review before M6. All 16 approved routes now exist. No final photographs/video delivered: ASSETS.md and original filenames/paths are unchanged, all readiness flags stay false, and no substitute media have been generated, sourced or requested.
+M5 accepted when the user said "continue with the next task." M6 polish and verification complete; awaiting visual review before M7. All 16 approved routes exist. No final photographs/video delivered: ASSETS.md and original filenames/paths are unchanged, all readiness flags stay false, and no substitute media have been generated, sourced or requested.
+
+## M6 changes and verification
+
+- Fixed gallery/native modal cleanup across browser history and cached route changes. Viewer and mobile menu close on popstate; gallery cleanup also closes the top-layer dialog when hidden/unmounted. Scroll locks are released, and viewer focus restoration only targets a visible trigger without moving the page.
+- Fixed fragment-history restoration: native fragment entries could restore the URL while leaving content from a different cached route. Dining menu anchors now use Next.js Link. The shared client skip link focuses/scrolls the visible main landmark without creating fragment history; its native anchor remains a no-JavaScript fallback. Back/forward now restores the correct page content, including dining menu fragments and the purchase flow.
+- Replaced the currentColor focus outline with contrasting dark/paper rings so solid buttons remain visibly focused on pale pages. Added a 3.51:1 control-border token for date/select and gallery controls. Enlarged standalone editorial/back/footer link targets; remaining small inline prose links use the inline-text exception.
+- Hero and closing imagery have a 60% black overlay: white text has at least 5.74:1 contrast even over a completely white underlying image. Muted text on paper is 5.79:1. Layout dimensions, canonical source ratios, IDs and filenames are unchanged. Final subject crops still need supplied media.
+- Replaced the starter Next favicon with a small code-native monochrome GM SVG at `app/icon.svg`; no photograph or video was created. Icon returns HTTP 200.
+- Final `pnpm lint`, `pnpm test` (all nine) and `pnpm build` pass. Build statically prerenders all 16 content routes and the icon. The previously documented Node module-type inference warning remains harmless. No dependencies or infrastructure added.
+- Production Chrome audit: all 16 content routes return 200, unknown rooms 404, links/anchors resolve, and public-page asset placements still match ASSETS.md. All routes checked at 1440, 1024, 768, 390 and 320px: no horizontal overflow or collapsed/incorrectly proportioned media frames. One h1 per active page, named visible controls, and no broken aria-labelledby/aria-describedby references. Native inline prose links are intentionally not enlarged.
+- Keyboard checks: first-tab skip link and active-main focus, cached-page skip behavior, mobile menu Tab/Escape/focus return, gallery Tab containment (browser chrome remains reachable), arrows/Escape/focus return, menu desktop-resize cleanup, and history dismissal of both dialogs. Back/forward preserves the 14-night Signature selection and $5,355 total; edit preserves its controls. Dining fragment → About → Back restores dining content and fragment.
+- Existing full purchase browser regression rerun: homepage search, all three room categories and discount boundaries, duplicate payment click protection, repeated cached journey, checkout/confirmation reload, invalid/direct selections and URL price tampering all pass. No browser exceptions or missing photograph/video requests.
+- Visual review of production desktop/mobile home and closing screenshots is coherent with the approved layout. Previous public/purchase screenshots and review evidence remain applicable. The local production preview runs at http://localhost:3100; temporary CDP scripts/screenshots stay in OS temp, outside Git. An existing development server at port 3000 was reused briefly for navigation fixes and left running.
+- Performance review confirms static page shells, local optimized font output, sized placeholders, responsive Next Image configuration, lazy below-fold media and no unready-media requests. No Lighthouse score, real-device/screen-reader certification or cross-browser result is claimed. Actual image transfer/decode/crop checks and video autoplay/pause/playback require delivered files. Those readiness flags remain false.
 
 ## Implemented through M5
 
@@ -16,7 +30,7 @@ M4 accepted when the user said "keep going." M5 demo purchase implemented and ve
 - Shared purchase summary/pricing/recovery UI and styles live under `features/stay/`; route-specific interaction stays colocated. Existing `StaySearch` is reused by home and stay pages. No dependencies added. TypeScript allows explicit .ts imports under noEmit so pure helpers run directly in native Node tests without a transpiler dependency.
 - Privacy disclosure now explains nonpersonal selection URLs, browser history/sharing and the lack of guest records. FAQ explains discount tiers and successful simulation. No real hotel/legal-service claims or contact submission added.
 
-## Verification
+## Verification through M5
 
 - Final `pnpm lint`, `pnpm test` (9 tests) and `pnpm build`: passed. Build includes TypeScript and static generation for all 16 content routes. Native Node test imports emit the previously documented harmless module-type inference warning.
 - Tests cover inclusive date limits, impossible/leap dates, noninteger/nonfinite counts, discount boundaries 1/6/7/13/14/30, integer-cent rounding, invalid rates/counts, safe product limits, allowlisted URL round-trips, duplicate/malformed/unknown parameters and calendar departure dates. The same nine tests pass in America/Los_Angeles and Pacific/Kiritimati.
@@ -29,8 +43,8 @@ M4 accepted when the user said "keep going." M5 demo purchase implemented and ve
 - Browser automation targets the visible main landmark because Next retains prior pages hidden in the DOM. Temporary scripts/screenshots are in OS temp, outside Git. Existing gallery keyboard/FAQ checks were completed in M4; broader review remains M6.
 - Production preview running at http://localhost:3100. No push or deployment performed.
 
-## Next after review: M6 only
+## Next after review: M7 only
 
-Review responsive layouts, keyboard/focus/contrast, content, link consistency and performance across the whole site. Reuse the nine meaningful tests and browser journey evidence; add verification only for unresolved concerns. Pay attention to back/forward and cached route behavior, malformed direct links, mobile purchase layout and full-site navigation. Confirm the demo stops at confirmation and all disclosures remain accurate.
+Prepare the approved README/case study and deployment review. The user must authorize deployment or repository publication/push explicitly. Do not add operational services or infrastructure. M6 has no known blocking implementation defects; user visual review remains pending. Reuse existing verification evidence unless a new change or concern warrants rerunning checks.
 
 Final image crops/performance and hero video playback/pause/autoplay still require user-supplied media. Preserve source ratios and page placements. Keep readiness false until original files exist; media delivery changes flags, not layouts. Do not generate substitutes, request missing files, add infrastructure or deploy/push without authorization. M7 remains pending for deployment/portfolio review.

@@ -19,11 +19,13 @@ The existing Geist font uses `next/font/google`; an uncached build needs access 
 
 ## Current milestone
 
-M5 demo purchase complete: all 16 approved routes exist. Homepage/stay search validates nonpersonal selections; room choices show discount totals, checkout simulates payment and confirmation ends the journey with explicitly fictional access details. No real money, booking, personal fields, inventory or backend. M5 awaits review before the M6 whole-site audit. Run `pnpm build` then `pnpm start --port 3100` to review locally at http://localhost:3100.
+M6 polish and verification complete; awaiting visual review before M7. All 16 approved routes exist, including the successful simulated purchase. Contrast, keyboard focus, responsive layouts, links and browser history have been checked. No real money, booking, personal fields, inventory or backend. Run `pnpm build` then `pnpm start --port 3100` to review locally at http://localhost:3100.
 
 Shared editorial primitives/styles are in `components/editorial.*`; typed room content is in `data/rooms.ts`. Homepage, menu, gallery and FAQ code/styles are colocated with their consumers. Room detail routes share `app/rooms/room-detail.tsx`. The Turbopack CSS rule preserves original extensions so CSS Modules keep their scoped exports.
 
 Nine date, pricing and query-validation tests use Node native TypeScript stripping (verified on Node 24). Shared purchase logic/UI lives in `features/stay/`. Validated URLs carry only arrival, nights, adults and category so refresh/direct entry work. Prices are calculated from fixed integer-cent room rates: 10% off for 7–13 nights or 15% for 14–30 nights. No guest records or persistent app storage; confirmation URLs reproduce a fictional presentation state, not a payment record.
+
+The shared skip link focuses the visible main landmark without adding fragment history. Dining fragment navigation uses Next.js Link so cached routes restore correctly. Gallery and mobile dialogs close on history changes; scroll locks and focus are restored. Detailed checks and media-dependent limitations are recorded in `.planning/HANDOFF.md`.
 
 ## Visual assets
 

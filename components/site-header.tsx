@@ -19,6 +19,10 @@ export function SiteHeader() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
+    dialog.current?.close();
+  }, [pathname]);
+
+  useEffect(() => {
     const update = () => setScrolled(window.scrollY > 24);
     update();
     window.addEventListener("scroll", update, { passive: true });
@@ -33,10 +37,13 @@ export function SiteHeader() {
     const closeOnDesktop = () => {
       if (desktop.matches) dialog.current?.close();
     };
+    const closeOnHistory = () => dialog.current?.close();
     desktop.addEventListener("change", closeOnDesktop);
+    window.addEventListener("popstate", closeOnHistory);
     return () => {
       document.body.style.overflow = previousOverflow;
       desktop.removeEventListener("change", closeOnDesktop);
+      window.removeEventListener("popstate", closeOnHistory);
     };
   }, [menuOpen]);
 

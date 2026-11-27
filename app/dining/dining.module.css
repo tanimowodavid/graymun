@@ -1,5 +1,6 @@
 .categories { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; padding-bottom: 2rem; border-bottom: 1px solid var(--line); }
 .categories a, .menuLink { text-decoration: underline; text-underline-offset: .3em; }
+.menuLink { display: inline-block; min-height: 1.5rem; }
 .categories a { padding-block: .5rem; }
 .menuGroup { margin-top: 4rem; }
 .menuGroup > h3 { margin-bottom: 2rem; }

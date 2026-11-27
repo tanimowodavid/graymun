@@ -1,12 +1,14 @@
 "use client";
 
 import { useEffect, useRef, useState, type KeyboardEvent } from "react";
+import { usePathname } from "next/navigation";
 import { AssetImage } from "@/components/asset-image";
 import { assets } from "@/data/assets";
 import { categories, galleryItems, type GalleryCategory } from "./gallery-items";
 import styles from "./gallery.module.css";
 
 export function Gallery() {
+  const pathname = usePathname();
   const [category, setCategory] = useState<GalleryCategory>("All");
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
   const dialog = useRef<HTMLDialogElement>(null);
@@ -16,10 +18,22 @@ export function Gallery() {
   const opened = activeIndex !== null;
 
   useEffect(() => {
+    // A native dialog stays in the browser's top layer across cached navigation.
+    if (pathname !== "/gallery") dialog.current?.close();
+  }, [pathname]);
+
+  useEffect(() => {
     if (!opened) return;
     const previousOverflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
-    return () => { document.body.style.overflow = previousOverflow; };
+    const viewer = dialog.current;
+    const closeOnHistory = () => viewer?.close();
+    window.addEventListener("popstate", closeOnHistory);
+    return () => {
+      window.removeEventListener("popstate", closeOnHistory);
+      viewer?.close();
+      document.body.style.overflow = previousOverflow;
+    };
   }, [opened]);
 
   function step(direction: number) {
@@ -51,7 +65,10 @@ export function Gallery() {
         </ul>
       </div>
       <dialog ref={dialog} className={styles.dialog} aria-labelledby="viewer-title" aria-describedby="viewer-help" onKeyDown={navigate}
-        onClose={() => { setActiveIndex(null); trigger.current?.focus(); }}>
+        onClose={() => {
+          setActiveIndex(null);
+          if (trigger.current?.getClientRects().length) trigger.current.focus({ preventScroll: true });
+        }}>
         <div className={styles.viewerTop}><h2 id="viewer-title">A closer look</h2><button type="button" onClick={() => dialog.current?.close()}>Close viewer</button></div>
         <p id="viewer-help" className="sr-only">Use the left and right arrow keys to browse. Escape closes the viewer.</p>
         <div className={styles.viewerBody}>

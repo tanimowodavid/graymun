@@ -1,6 +1,6 @@
 # Task tracker
 
-M4 accepted through the user's instruction to keep going. M5 implemented and awaiting review; later milestones remain pending. ASSETS.md is canonical; final photographs and video will be supplied by the user.
+M5 accepted through the user's instruction to continue with the next task. M6 polish and verification complete; awaiting visual review before M7. ASSETS.md is canonical; final photographs and video will be supplied by the user.
 
 | ID | Task | Status |
 |---|---|---|
@@ -13,10 +13,10 @@ M4 accepted through the user's instruction to keep going. M5 implemented and awa
 | M4.1 | Rooms overview and details | Complete; accepted for continuation |
 | M4.2 | Dining, experiences and gallery | Complete; accepted for continuation |
 | M4.3 | About, contact, FAQ and demo policies | Complete; accepted for continuation |
-| M5.1 | Stay selection and pricing validation | Complete; awaiting review. Validated URL transfer, local dates, three category totals and discount tiers |
-| M5.2 | Demo checkout and confirmation | Complete; awaiting review. Always-successful valid simulation, duplicate-click protection, conditional imagery and fictional access details; checks in HANDOFF.md |
-| M6.1 | Responsive, accessibility and performance review | Pending |
-| M6.2 | Tests and build verification | Pending |
+| M5.1 | Stay selection and pricing validation | Complete; accepted for continuation. Validated URL transfer, local dates, three category totals and discount tiers |
+| M5.2 | Demo checkout and confirmation | Complete; accepted for continuation. Always-successful valid simulation, duplicate-click protection, conditional imagery and fictional access details |
+| M6.1 | Responsive, accessibility and performance review | Complete; awaiting visual review. Contrast/focus/target polish, cached navigation and dialog cleanup verified; delivered-media checks remain pending |
+| M6.2 | Tests and build verification | Complete. Lint, nine tests, production build and full-site browser audit passed; results and limits in HANDOFF.md |
 | M7.1 | README, case study and deployment review | Pending |
 
 No tasks for backend, guest portal or hotel operations. See PLAN.md for acceptance criteria.

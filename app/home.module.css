@@ -22,7 +22,7 @@
 .copy > p { margin-top: 1.5rem; }
 .copy > p, .sectionHeading p, .home figcaption p, .roomCard > p { color: var(--muted); }
 .dark .copy > p, .dark .sectionHeading p, .dark figcaption p, .dark .roomCard > p { color: #c5c6c2; }
-.actionLink { display: inline-block; margin-top: 1.75rem; font-size: .875rem; text-decoration: underline; text-underline-offset: .35em; }
+.actionLink { display: inline-block; min-height: 1.5rem; margin-top: 1.75rem; font-size: .875rem; text-decoration: underline; text-underline-offset: .35em; }
 .sectionHeading { display: flex; justify-content: space-between; align-items: end; gap: 3rem; margin-bottom: clamp(2.5rem, 5vw, 4rem); }
 .sectionHeading > div { max-width: 25rem; }
 .roomGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; }
@@ -48,7 +48,8 @@
 .galleryGrid figcaption { font-size: .875rem; color: var(--muted); }
 .closing { position: relative; min-height: 32rem; display: grid; align-items: center; color: var(--white); }
 .closingMedia { position: absolute; inset: 0; width: 100%; height: 100%; }
-.closingCopy { position: relative; padding-block: 5rem; }
+.closing::after { content: ""; position: absolute; inset: 0; background: rgb(0 0 0 / .6); pointer-events: none; }
+.closingCopy { position: relative; z-index: 1; padding-block: 5rem; }
 .closingCopy > a { margin-top: 2rem; }
 .closingCopy > a:hover { background: var(--white); color: var(--ink); }
 
