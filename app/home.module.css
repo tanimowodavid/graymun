@@ -22,9 +22,7 @@
 .copy > p { margin-top: 1.5rem; }
 .copy > p, .sectionHeading p, .home figcaption p, .roomCard > p { color: var(--muted); }
 .dark .copy > p, .dark .sectionHeading p, .dark figcaption p, .dark .roomCard > p { color: #c5c6c2; }
-.pendingAction { display: inline-block; margin-top: 1.75rem; font-size: .875rem; cursor: default; }
-.pendingAction small { display: block; margin-top: .35rem; font-size: .7rem; color: var(--muted); }
-.dark .pendingAction small { color: #c5c6c2; }
+.actionLink { display: inline-block; margin-top: 1.75rem; font-size: .875rem; text-decoration: underline; text-underline-offset: .35em; }
 .sectionHeading { display: flex; justify-content: space-between; align-items: end; gap: 3rem; margin-bottom: clamp(2.5rem, 5vw, 4rem); }
 .sectionHeading > div { max-width: 25rem; }
 .roomGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; }
@@ -58,7 +56,7 @@
   .roomGrid { gap: 1.25rem; }
   .roomRate { flex-direction: column; gap: 0; }
   .roomRate > span { margin-top: 1rem; }
-  .roomRate .pendingAction { margin-top: 1rem; }
+  .roomRate .actionLink { margin-top: 1rem; }
 }
 
 @media (max-width: 48rem) {

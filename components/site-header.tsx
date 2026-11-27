@@ -5,10 +5,10 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 
 const sections = [
-  { label: "Rooms", id: "rooms" },
-  { label: "Dining", id: "dining" },
-  { label: "Experiences", id: "experiences" },
-  { label: "Gallery", id: "gallery" },
+  { label: "Rooms", href: "/rooms" },
+  { label: "Dining", href: "/dining" },
+  { label: "Experiences", href: "/experiences" },
+  { label: "Gallery", href: "/gallery" },
 ];
 
 export function SiteHeader() {
@@ -42,7 +42,7 @@ export function SiteHeader() {
   }, [menuOpen]);
 
   function closeAfterNavigation(id: string) {
-    navigationTarget.current = id;
+    navigationTarget.current = pathname === "/" ? id : null;
     dialog.current?.close();
   }
 
@@ -67,7 +67,7 @@ export function SiteHeader() {
       <div className="header-inner page-width">
         <Link href="/" className="wordmark" aria-label="GRAY MÜN home">GRAY MÜN</Link>
         <nav className="desktop-nav" aria-label="Main navigation">
-          {sections.map(({ label, id }) => <Link key={id} href={`/#${id}`}>{label}</Link>)}
+          {sections.map(({ label, href }) => <Link key={href} href={href} aria-current={pathname === href || pathname.startsWith(`${href}/`) ? "page" : undefined}>{label}</Link>)}
         </nav>
         <Link href="/#stay-search" className="button button--outline header-stay">Find a stay</Link>
         <button ref={menuTrigger} className="menu-toggle" type="button" aria-haspopup="dialog" aria-controls="mobile-menu" aria-expanded={menuOpen}
@@ -79,7 +79,7 @@ export function SiteHeader() {
           <button type="button" className="menu-toggle" onClick={() => dialog.current?.close()}>Close menu</button>
         </div>
         <nav aria-label="Mobile navigation">
-          {sections.map(({ label, id }) => <Link key={id} href={`/#${id}`} onClick={() => closeAfterNavigation(id)}>{label}</Link>)}
+          {sections.map(({ label, href }) => <Link key={href} href={href} aria-current={pathname === href || pathname.startsWith(`${href}/`) ? "page" : undefined} onClick={() => dialog.current?.close()}>{label}</Link>)}
         </nav>
         <Link href="/#stay-search" className="button button--solid" onClick={() => closeAfterNavigation("stay-search")}>Find a stay</Link>
       </dialog>

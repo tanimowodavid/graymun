@@ -1,0 +1,26 @@
+.filters { display: flex; flex-wrap: wrap; gap: .75rem; }
+.filters button { min-height: 2.75rem; border: 1px solid var(--line); background: transparent; color: var(--ink); padding: .6rem 1.25rem; }
+.filters button[aria-pressed="true"] { background: var(--ink); color: var(--white); border-color: var(--ink); }
+.count { margin-block: 1.5rem 2rem; font-size: .8rem; color: var(--muted); }
+.masonry { columns: 3; column-gap: 2rem; list-style: none; padding: 0; margin: 0; }
+.masonry li { break-inside: avoid; margin-bottom: 2rem; }
+.masonry figure { margin: 0; }
+.masonry figcaption { font-size: .875rem; color: var(--muted); margin-top: .75rem; }
+.tile { display: block; width: 100%; padding: 0; border: 0; background: transparent; }
+.tile:hover { outline: 1px solid var(--ink); outline-offset: 4px; }
+.dialog { position: fixed; inset: 0; width: 100%; max-width: none; height: 100dvh; max-height: none; margin: 0; padding: clamp(1rem, 3vw, 3rem); border: 0; background: var(--ink); color: var(--paper); overflow-y: auto; }
+.dialog[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; gap: 1rem; }
+.dialog::backdrop { background: var(--ink); }
+.viewerTop { display: flex; justify-content: space-between; gap: 1rem; align-items: center; }
+.dialog .viewerTop h2 { font-size: 1.25rem; letter-spacing: -.02em; }
+.dialog button { min-height: 2.75rem; padding: .6rem 1rem; border: 1px solid #92948e; background: transparent; color: var(--paper); }
+.dialog button:hover { background: var(--paper); color: var(--ink); }
+.viewerBody { display: grid; justify-items: center; align-content: center; min-height: 0; }
+.viewerBody figure { margin: 0; max-width: 80rem; }
+.viewerBody figcaption { margin-top: 1rem; line-height: 1.5; }
+.viewerBody figcaption strong { font-weight: 500; }
+.viewerBody figcaption p { color: #c5c6c2; font-size: .8rem; margin-top: .25rem; }
+.viewerControls { display: flex; align-items: center; justify-content: center; gap: clamp(1rem, 4vw, 4rem); }
+.viewerControls span { min-width: 4rem; text-align: center; font-size: .8rem; }
+@media (max-width: 64rem) { .masonry { columns: 2; } }
+@media (max-width: 35rem) { .masonry { columns: 1; } }

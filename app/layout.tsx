@@ -20,9 +20,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         {children}
         <footer className="site-footer page-width">
           <Link className="wordmark" href="/" aria-label="GRAY MÜN home">GRAY MÜN</Link>
-          <nav className="footer-nav" aria-label="Upcoming information pages">
+          <nav className="footer-nav" aria-label="Information pages">
             {["About", "Contact", "FAQ", "Privacy", "Terms"].map((label) => (
-              <span key={label} data-pending-route={`/${label.toLowerCase()}`} aria-disabled="true">{label}<small className="footer-soon">Coming soon</small></span>
+              <Link key={label} href={`/${label.toLowerCase()}`}>{label}</Link>
             ))}
           </nav>
           <p>Fictional hotel. Portfolio concept.<br />No real bookings or payments.</p>

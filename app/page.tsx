@@ -4,14 +4,9 @@ import styles from "./home.module.css";
 import { Hero } from "./hero";
 import { StaySearch } from "./stay-search";
 import { ButtonLink } from "@/components/button-link";
-
-const nightlyRate = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
-
-const rooms = [
-  { name: "Essential", image: "R01", size: 32, nightlyRateCents: 18000, description: "Everything you need, thoughtfully placed. A king bed, dedicated workspace and a view of the city." },
-  { name: "Executive", image: "R02", size: 48, nightlyRateCents: 28000, description: "More room to find your rhythm. A generous workspace, a quiet lounge and a jacuzzi to unwind." },
-  { name: "Signature", image: "R03", size: 75, nightlyRateCents: 45000, description: "Space to make your own. A separate living room, panoramic windows and a private jacuzzi." },
-] satisfies { name: string; image: AssetId; size: number; nightlyRateCents: number; description: string }[];
+import Link from "next/link";
+import { rooms } from "@/data/rooms";
+import { formatUsd } from "@/data/format-price";
 
 const gallery = [
   { id: "A02", caption: "A welcome in the city" },
@@ -21,11 +16,11 @@ const gallery = [
   { id: "A04", caption: "Considered in every detail" },
 ] satisfies { id: AssetId; caption: string }[];
 
-function PendingPage({ route, children }: { route: string; children: React.ReactNode }) {
+function PageLink({ route, children }: { route: string; children: React.ReactNode }) {
   return (
-    <span data-pending-route={route} className={styles.pendingAction} aria-disabled="true">
-      {children}<small>Coming soon</small>
-    </span>
+    <Link href={route} className={styles.actionLink}>
+      {children}
+    </Link>
   );
 }
 
@@ -41,7 +36,7 @@ export default function Home() {
           <h2 id="philosophy-title">The city outside.<br />Your space within.</h2>
           <p>Warm walnut. Natural stone. Light that moves with the day. A quiet retreat in the heart of the business district, designed to feel easy from the moment you arrive.</p>
           <p>Privacy when you want it. A familiar face when you need one.</p>
-          <PendingPage route="/about">Our philosophy</PendingPage>
+          <PageLink route="/about">Our philosophy</PageLink>
         </div>
       </section>
 
@@ -49,7 +44,7 @@ export default function Home() {
         <div className={`${styles.section} page-width`}>
           <div className={styles.sectionHeading}>
             <h2 id="rooms-title" tabIndex={-1}>Find your kind<br />of room.</h2>
-            <div><p>Three ways to settle in. King beds, dedicated workspaces and breakfast included in every stay.</p><PendingPage route="/rooms">Explore all room details</PendingPage></div>
+            <div><p>Three ways to settle in. King beds, dedicated workspaces and breakfast included in every stay.</p><PageLink route="/rooms">Explore all room details</PageLink></div>
           </div>
           <div className={styles.roomGrid}>
             {rooms.map((room) => (
@@ -57,7 +52,7 @@ export default function Home() {
                 <AssetImage id={room.image} sizes="(max-width: 48rem) 100vw, 30vw" />
                 <div className={styles.roomTitle}><h3>{room.name}</h3><span>{room.size} m²</span></div>
                 <p>{room.description}</p>
-                <div className={styles.roomRate}><span>{nightlyRate.format(room.nightlyRateCents / 100)} <small>/ night</small></span><PendingPage route={`/rooms/${room.name.toLowerCase()}`}>Room details</PendingPage></div>
+                <div className={styles.roomRate}><span>{formatUsd(room.nightlyRateCents)} <small>/ night</small></span><PageLink route={`/rooms/${room.slug}`}>Room details</PageLink></div>
               </article>
             ))}
           </div>
@@ -83,7 +78,7 @@ export default function Home() {
         <div className={`${styles.section} page-width`}>
           <div className={styles.sectionHeading}>
             <h2 id="dining-title">Good food.<br />Your own pace.</h2>
-            <div><p>Start with breakfast. Linger over dinner. Find your usual spot for a coffee in between.</p><PendingPage route="/dining">Discover the menus</PendingPage></div>
+            <div><p>Start with breakfast. Linger over dinner. Find your usual spot for a coffee in between.</p><PageLink route="/dining">Discover the menus</PageLink></div>
           </div>
           <div className={styles.diningGrid}>
             <figure><AssetImage id="D01" sizes="(max-width: 48rem) 100vw, 58vw" /><figcaption><h3>The restaurant</h3><p>International favourites and regional specialties, served in a warm, unhurried setting.</p></figcaption></figure>
@@ -95,7 +90,7 @@ export default function Home() {
       <section className={`${styles.section} page-width`} id="experiences" tabIndex={-1} aria-labelledby="facilities-title">
         <div className={styles.sectionHeading}>
           <h2 id="facilities-title">Make room<br />for yourself.</h2>
-          <div><p>A swim, a workout or something fresh to wear. Small comforts that make a day feel like your own.</p><PendingPage route="/experiences">All experiences</PendingPage></div>
+          <div><p>A swim, a workout or something fresh to wear. Small comforts that make a day feel like your own.</p><PageLink route="/experiences">All experiences</PageLink></div>
         </div>
         <div className={styles.facilityGrid}>
           <figure className={styles.pool}><AssetImage id="E01" sizes="(max-width: 48rem) 100vw, 58vw" /><figcaption><h3>A quieter kind of pool</h3><p>Warm water, limestone and space to slow down.</p></figcaption></figure>
@@ -113,13 +108,13 @@ export default function Home() {
           <div className={styles.copy}>
             <h2 id="people-title">A human touch.<br />Naturally.</h2>
             <p>The best service knows when to step forward and when to give you space. Thoughtful people, quietly taking care of the details.</p>
-            <PendingPage route="/about">Meet GRAY MÜN</PendingPage>
+            <PageLink route="/about">Meet GRAY MÜN</PageLink>
           </div>
         </div>
       </section>
 
       <section className={`${styles.section} page-width`} id="gallery" tabIndex={-1} aria-labelledby="gallery-title">
-        <div className={styles.sectionHeading}><h2 id="gallery-title">A closer look.</h2><PendingPage route="/gallery">Full gallery</PendingPage></div>
+        <div className={styles.sectionHeading}><h2 id="gallery-title">A closer look.</h2><PageLink route="/gallery">Full gallery</PageLink></div>
         <div className={styles.galleryGrid}>
           {gallery.map((image, index) => (
             <figure key={image.id}>

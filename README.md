@@ -19,9 +19,9 @@ The existing Geist font uses `next/font/google`; an uncached build needs access 
 
 ## Current milestone
 
-M3 homepage: all editorial sections, responsive asset placeholders, working in-page navigation and validated date/duration/adult search that leads to the room comparison. Future public-page destinations are visibly marked Coming soon. Public pages (M4) and demo purchase (M5) remain pending; the homepage awaits milestone review. Run `pnpm build` then `pnpm start --port 3100` to review locally at http://localhost:3100.
+M4 public pages complete: rooms overview and three detail pages, dining menus, experiences, filterable gallery with keyboard-accessible viewer, about, contact/FAQ and demo privacy/terms. Navigation and footer link to actual pages. Date search still compares rooms on the homepage; demo purchase (M5) remains pending. M4 awaits milestone review. Run `pnpm build` then `pnpm start --port 3100` to review locally at http://localhost:3100.
 
-Homepage styles are colocated in `app/home.module.css`. The Turbopack CSS rule preserves original extensions so CSS Modules keep their scoped exports.
+Shared editorial primitives/styles are in `components/editorial.*`; typed room content is in `data/rooms.ts`. Homepage, menu, gallery and FAQ code/styles are colocated with their consumers. Room detail routes share `app/rooms/room-detail.tsx`. The Turbopack CSS rule preserves original extensions so CSS Modules keep their scoped exports.
 
 Date validation tests use Node native TypeScript stripping (verified on Node 24). Search uses local calendar dates and keeps only temporary nonpersonal form state. Discount pricing and inter-route selection transfer are reserved for M5.
 
