@@ -1,5 +1,5 @@
-# Planning workspace
+# GRAY MÜN planning workspace
 
-Read root AGENTS.md first. PROJECT.md describes the product; BRAND.md the identity; REQUIREMENTS.md the approved behavior; DECISIONS.md the rationale; ARCHITECTURE.md the technical state; PLAN.md the approved implementation sequence; TASKS.md the execution status; HANDOFF.md the latest continuation point; ASSETS.md the image inventory.
+Planning complete. Read root AGENTS.md first, then PROJECT.md (product), BRAND.md (visual identity), REQUIREMENTS.md (scope and behavior), DECISIONS.md (approved and superseded decisions), ARCHITECTURE.md (technical direction), PLAN.md (milestones), TASKS.md (status), HANDOFF.md (continuation) and ASSETS.md (media).
 
-Keep facts separate from proposals. Update affected files in the same change as implementation. Do not mark work complete without evidence. Keep HANDOFF.md concise and current; include validation results and blockers. PLAN.md remains empty until explicitly approved.
+Latest scope correction takes precedence over previous discussions. Keep documentation current with implementation; do not mark tasks complete without evidence. PLAN.md is populated following planning completion. Implementation requires user authorization and milestone review.

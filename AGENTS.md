@@ -18,5 +18,5 @@ Read `.planning/README.md`, `PROJECT.md`, `BRAND.md`, `REQUIREMENTS.md`, `DECISI
 4. Update TASKS.md, HANDOFF.md and any affected documentation. Record new approved decisions in DECISIONS.md.
 5. Review the diff and commit coherent, verified progress using a single-line Conventional Commit, e.g. `feat: add room selection`, `fix: correct stay date validation`, `docs: update project handoff`. Do not commit unrelated user changes, secrets or generated build output. Do not push unless requested.
 
-## Planning gate
-PLAN.md is intentionally empty until the user approves the implementation plan. Do not populate it or begin feature implementation merely because a proposal exists. During planning, record confirmed requirements and unresolved questions separately.
+## Scope and execution gate
+Planning is complete and PLAN.md contains the implementation sequence. Begin implementation only when the user authorizes it. Complete one milestone at a time and wait for review. The latest scope in REQUIREMENTS.md supersedes earlier proposals: Next.js-only marketing site, demo purchase always succeeds for valid selections, no personal data or real transactions, no guest dashboard or hotel operations. Do not add infrastructure or operational features without explicit approval.
