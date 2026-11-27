@@ -12,7 +12,7 @@ type AssetImageProps = {
 export function AssetImage({ id, sizes, priority = false, decorative = false, className = "" }: AssetImageProps) {
   const asset = assets[id];
   return (
-    <div className={`asset-frame ${className}`} style={{ aspectRatio: asset.aspectRatio }}>
+    <div data-asset-id={id} className={`asset-frame ${className}`} style={{ aspectRatio: asset.aspectRatio }}>
       {asset.ready ? (
         <Image src={asset.url} alt={decorative ? "" : asset.alt} fill sizes={sizes} priority={priority} className="asset-photo" />
       ) : (

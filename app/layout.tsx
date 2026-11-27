@@ -20,6 +20,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         {children}
         <footer className="site-footer page-width">
           <Link className="wordmark" href="/" aria-label="GRAY MÜN home">GRAY MÜN</Link>
+          <nav className="footer-nav" aria-label="Upcoming information pages">
+            {["About", "Contact", "FAQ", "Privacy", "Terms"].map((label) => (
+              <span key={label} aria-disabled="true">{label}<span className="sr-only"> (coming in a later milestone)</span></span>
+            ))}
+          </nav>
           <p>Fictional hotel. Portfolio concept.<br />No real bookings or payments.</p>
         </footer>
       </body>

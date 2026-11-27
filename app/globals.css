@@ -60,12 +60,9 @@ a.button--outline:hover { background: var(--ink); color: var(--white); }
 .hero-copy { position: relative; display: flex; height: 100%; flex-direction: column; justify-content: end; padding-block: 10rem 3.5rem; }
 .hero-copy h1 { max-width: 12ch; font-size: clamp(3.75rem, 8.5vw, 9rem); line-height: .98; letter-spacing: -.055em; }
 .hero-copy p { margin-top: 1.75rem; font-size: clamp(1rem, 1.5vw, 1.2rem); }
-.foundation-note { display: grid; grid-template-columns: 1.2fr 1fr; gap: clamp(2rem, 6vw, 7rem); padding-block: var(--space-section); }
-.foundation-note h2 { max-width: 15ch; margin-bottom: 1.5rem; font-size: clamp(2.4rem, 4vw, 4rem); line-height: 1.1; letter-spacing: -.04em; }
-.foundation-note p { color: var(--muted); }
-.foundation-note .button { margin-top: 2rem; }
 .site-footer { display: flex; justify-content: space-between; gap: 2rem; padding-block: 2.5rem; border-top: 1px solid var(--line); }
 .site-footer p { font-size: .8rem; color: var(--muted); }
+.footer-nav { display: flex; flex-wrap: wrap; align-content: start; gap: .75rem 1.5rem; max-width: 22rem; font-size: .875rem; }
 @media (max-width: 63.999rem) {
   .desktop-nav, .pending-stay { display: none; }
   .menu-toggle { display: inline-flex; align-items: center; }
@@ -75,7 +72,6 @@ a.button--outline:hover { background: var(--ink); color: var(--white); }
 @media (max-width: 40rem) {
   .hero-preview { min-height: 32rem; }
   .hero-copy { padding-bottom: 2.5rem; }
-  .foundation-note { grid-template-columns: 1fr; }
   .site-footer { flex-direction: column; }
 }
 @media (prefers-reduced-motion: reduce) {

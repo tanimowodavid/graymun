@@ -8,7 +8,7 @@ const nextConfig: NextConfig = {
     rules: {
       "*.css": {
         loaders: ["@tailwindcss/turbopack"],
-        as: "*.css",
+        // Preserve .module.css identity so Next exports scoped class names.
       },
     },
   },

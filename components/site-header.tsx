@@ -62,7 +62,7 @@ export function SiteHeader() {
         </div>
         <nav aria-label="Mobile navigation"><PendingNavigation /></nav>
         <p>Rooms, dining and more are coming in the next milestones.</p>
-        <Link href="/#preview" className="button button--outline" onClick={() => dialog.current?.close()}>View the foundation</Link>
+        <Link href="/#preview" className="button button--outline" onClick={() => dialog.current?.close()}>View the homepage preview</Link>
       </dialog>
     </header>
   );

@@ -18,7 +18,9 @@ The existing Geist font uses `next/font/google`; an uncached build needs access 
 
 ## Current milestone
 
-M1 foundation preview only: responsive brand shell, navigation primitives, type/color/spacing tokens and asset placeholders. Public routes and demo purchase will follow after milestone review. Pending navigation items intentionally have no links to missing pages.
+M2 homepage layout preview: all approved editorial sections, responsive placeholder placements, room cards, static stay search layout and inactive page/CTA labels. The mockup awaits visual review before M3 interaction and route wiring. Public pages and demo purchase remain pending. Run `pnpm build` then `pnpm start --port 3100` to review locally at http://localhost:3100.
+
+Homepage styles are colocated in `app/home.module.css`. The Turbopack CSS rule preserves original extensions so CSS Modules keep their scoped exports.
 
 ## Visual assets
 
