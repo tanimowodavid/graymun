@@ -1,6 +1,16 @@
 # Current handoff — 2026-11-27
 
-M5 accepted when the user said "continue with the next task." M6 polish and verification complete; awaiting visual review before M7. All 16 approved routes exist. No final photographs/video delivered: ASSETS.md and original filenames/paths are unchanged, all readiness flags stay false, and no substitute media have been generated, sourced or requested.
+M6 accepted for continuation when the user said "continue." M7 documentation and local deployment preparation complete; awaiting review and explicit authorization for deployment. M7 as a whole remains incomplete until an authorized deployment is verified. All 16 approved routes exist. No final photographs/video delivered: ASSETS.md and original filenames/paths are unchanged, all readiness flags stay false, and no substitute media have been generated, sourced or requested.
+
+## M7 preparation
+
+- Expanded the root README with setup, all route groups, demo behavior, implementation boundaries, asset replacement instructions and links to the case study and deployment guide.
+- Added `docs/CASE_STUDY.md`: the fictional brief, architectural design choices, canonical media strategy, short demo journey, engineering tradeoffs, verification evidence and honest remaining limits. No fabricated business metrics, delivered photography or hosted outcome.
+- Added `docs/DEPLOYMENT.md`: concrete Vercel settings, local release commands, original media paths/readiness, approval boundaries and hosted smoke checks. Official Vercel Node/package-manager/build/Next.js documentation was checked on 2026-11-27 and linked beside the settings. Use the Next.js preset, repository root, managed output defaults, frozen pnpm install and pnpm build. No extra deployment configuration file or platform service is needed.
+- Declared `engines.node: 24.x` in package.json, matching the verified local major and a supported Vercel major rather than following a newer default. The existing `packageManager` remains pnpm 10.18.1. The guide specifies the platform-only Corepack opt-in needed to honor that pin; the app itself needs no environment variables or secrets. No dependencies changed and the lockfile is unchanged.
+- `pnpm install --frozen-lockfile --offline` passed using the existing local store. `pnpm lint`, all nine native Node tests and `pnpm build` passed on Node 24.22.2 / pnpm 10.18.1. All sixteen content routes and the SVG icon prerender. The existing harmless Node module-type inference warning remains. The offline install and local build do not establish that a remote build has succeeded.
+- Checked all eleven relative Markdown links across README and the two new documents; all resolve. Runtime declarations match the documented versions. Reused M6 browser evidence because no page/component/style behavior changed in M7; no full browser rerun was needed.
+- Local production preview restarted at http://localhost:3100. No Vercel CLI installed, project linked/created, credentials requested, deployment performed, Git push or repository-visibility change made by this work. No hosted URL has been created or verified in this session.
 
 ## M6 changes and verification
 
@@ -43,8 +53,8 @@ M5 accepted when the user said "continue with the next task." M6 polish and veri
 - Browser automation targets the visible main landmark because Next retains prior pages hidden in the DOM. Temporary scripts/screenshots are in OS temp, outside Git. Existing gallery keyboard/FAQ checks were completed in M4; broader review remains M6.
 - Production preview running at http://localhost:3100. No push or deployment performed.
 
-## Next after review: M7 only
+## Next: explicit publication decision
 
-Prepare the approved README/case study and deployment review. The user must authorize deployment or repository publication/push explicitly. Do not add operational services or infrastructure. M6 has no known blocking implementation defects; user visual review remains pending. Reuse existing verification evidence unless a new change or concern warrants rerunning checks.
+The local review package is complete. Obtain explicit authorization before deploying a Vercel preview or production release; choose the authorized account/project and media state. Preserve any approval given in response to a concrete deployment proposal. Repository pushes/public visibility need separate explicit approval. Follow `docs/DEPLOYMENT.md`, verify the actual hosted URL, and record the commit, environment, media state and observed results. Do not add operational services or infrastructure. Reuse existing local evidence unless a new change or concern warrants rerunning checks.
 
-Final image crops/performance and hero video playback/pause/autoplay still require user-supplied media. Preserve source ratios and page placements. Keep readiness false until original files exist; media delivery changes flags, not layouts. Do not generate substitutes, request missing files, add infrastructure or deploy/push without authorization. M7 remains pending for deployment/portfolio review.
+Final image crops/performance and hero video playback/pause/autoplay still require user-supplied media. Preserve source ratios and page placements. Keep readiness false until original files exist; media delivery changes flags, not layouts. Do not generate substitutes, request missing files, add infrastructure or deploy/push without authorization. A placeholder preview can be deployed if explicitly authorized; final-media verification remains a separate pending step.
