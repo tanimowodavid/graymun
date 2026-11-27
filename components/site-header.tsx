@@ -15,7 +15,6 @@ export function SiteHeader() {
   const pathname = usePathname();
   const dialog = useRef<HTMLDialogElement>(null);
   const menuTrigger = useRef<HTMLButtonElement>(null);
-  const navigationTarget = useRef<string | null>(null);
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
 
@@ -41,27 +40,10 @@ export function SiteHeader() {
     };
   }, [menuOpen]);
 
-  function closeAfterNavigation(id: string) {
-    navigationTarget.current = pathname === "/" ? id : null;
-    dialog.current?.close();
-  }
-
   function onClose() {
     setMenuOpen(false);
-    const id = navigationTarget.current;
-    navigationTarget.current = null;
-    if (id) {
-      // Wait for background scrolling to be restored before focusing the section.
-      requestAnimationFrame(() => {
-        const target = document.getElementById(id);
-        target?.focus({ preventScroll: true });
-        target?.scrollIntoView({ block: "start" });
-      });
-    } else {
-      menuTrigger.current?.focus();
-    }
+    menuTrigger.current?.focus();
   }
-
   return (
     <header className={`site-header${scrolled || pathname !== "/" ? " site-header--solid" : ""}`}>
       <div className="header-inner page-width">
@@ -69,7 +51,7 @@ export function SiteHeader() {
         <nav className="desktop-nav" aria-label="Main navigation">
           {sections.map(({ label, href }) => <Link key={href} href={href} aria-current={pathname === href || pathname.startsWith(`${href}/`) ? "page" : undefined}>{label}</Link>)}
         </nav>
-        <Link href="/#stay-search" className="button button--outline header-stay">Find a stay</Link>
+        <Link href="/stay" className="button button--outline header-stay">Find a stay</Link>
         <button ref={menuTrigger} className="menu-toggle" type="button" aria-haspopup="dialog" aria-controls="mobile-menu" aria-expanded={menuOpen}
           onClick={() => { dialog.current?.showModal(); setMenuOpen(true); }}>Menu</button>
       </div>
@@ -81,7 +63,7 @@ export function SiteHeader() {
         <nav aria-label="Mobile navigation">
           {sections.map(({ label, href }) => <Link key={href} href={href} aria-current={pathname === href || pathname.startsWith(`${href}/`) ? "page" : undefined} onClick={() => dialog.current?.close()}>{label}</Link>)}
         </nav>
-        <Link href="/#stay-search" className="button button--solid" onClick={() => closeAfterNavigation("stay-search")}>Find a stay</Link>
+        <Link href="/stay" className="button button--solid" onClick={() => dialog.current?.close()}>Find a stay</Link>
       </dialog>
     </header>
   );

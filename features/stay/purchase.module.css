@@ -1,0 +1,54 @@
+.loading { padding-block: 2rem 5rem; color: var(--muted); }
+.recovery { padding-block: 1rem var(--space-section); }
+.recovery h2 { font-size: clamp(1.8rem, 3vw, 3rem); line-height: 1.15; letter-spacing: -.03em; font-weight: 400; }
+.recovery p { margin-block: 1.5rem 2rem; color: var(--muted); }
+.notice { margin-block: 2rem; padding: 1.25rem; border: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+.options { padding-block: 3rem var(--space-section); }
+.options h2 { font-size: clamp(2rem, 3.5vw, 3.5rem); line-height: 1.1; letter-spacing: -.04em; font-weight: 400; margin-bottom: 2rem; }
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; }
+.card { min-width: 0; display: flex; flex-direction: column; }
+.card h3 { margin-block: 1.5rem .75rem; font-size: 1.75rem; letter-spacing: -.03em; font-weight: 400; }
+.card p { color: var(--muted); }
+.card > a { margin-top: auto; }
+.card .cardTotal { color: var(--ink); margin-top: 1.5rem; font-size: 1.5rem; }
+.card .finePrint { margin-block: .5rem 1.5rem; }
+.card .unavailable { display: block; margin-top: 1.5rem; padding-block: 1rem; color: var(--muted); font-size: .85rem; }
+.highlight { outline: 1px solid var(--ink); outline-offset: .75rem; }
+.selectionLabel { font-size: .8rem; color: var(--muted); margin-block: 1rem; }
+.summary { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2rem; align-items: start; }
+.summary h2, .priceBox h2, .access h2 { font-size: clamp(1.75rem, 3vw, 2.5rem); font-weight: 400; letter-spacing: -.03em; line-height: 1.15; margin-bottom: 1rem; }
+.summary p { color: var(--muted); }
+.compact { grid-template-columns: minmax(0, 12rem) minmax(0, 1fr); }
+.details { margin-block: 1.5rem; display: grid; gap: 1rem; }
+.details dt { font-size: .8rem; color: var(--muted); }
+.details dd { margin: .25rem 0 0; }
+.review { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: clamp(2rem, 6vw, 6rem); padding-bottom: var(--space-section); }
+.priceBox { padding: clamp(1.25rem, 3vw, 3rem); background: #f0f1ed; }
+.priceDetails { display: grid; gap: 1rem; margin-block: 2rem 1rem; }
+.priceDetails > div { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+.priceDetails dt { color: var(--muted); font-size: .875rem; }
+.priceDetails dd { margin: 0; white-space: nowrap; }
+.priceDetails .total { border-top: 1px solid var(--line); padding-top: 1rem; margin-top: .5rem; font-size: 1.5rem; }
+.priceDetails .total dt { color: var(--ink); font-size: 1rem; }
+.finePrint { font-size: .8rem; color: var(--muted); }
+.payment { margin-top: 2rem; }
+.payment p { color: var(--muted); font-size: .875rem; margin-bottom: 1.5rem; }
+.payment button { width: 100%; }
+.payment button:disabled { opacity: .7; cursor: wait; }
+.error { color: #a52424; margin-top: 1rem; }
+.edit { display: inline-block; margin-top: 2rem; text-decoration: underline; text-underline-offset: .3em; }
+.confirmation { padding-bottom: var(--space-section); }
+.confirmation .priceBox { margin-top: 3rem; max-width: 42rem; }
+.access { padding-block: 3rem; margin-top: 3rem; border-top: 1px solid var(--line); }
+.access dl { display: flex; flex-wrap: wrap; gap: 3rem; margin-block: 2rem; }
+.access dt { font-size: .8rem; color: var(--muted); }
+.access dd { margin: .5rem 0 0; font-size: 1.5rem; }
+.access p { color: var(--muted); }
+@media (max-width: 64rem) {
+  .review { grid-template-columns: 1fr; }
+  .compact { grid-template-columns: minmax(0, 14rem) minmax(0, 1fr); }
+}
+@media (max-width: 48rem) {
+  .cards, .summary { grid-template-columns: 1fr; }
+  .cards { gap: 3rem; }
+}

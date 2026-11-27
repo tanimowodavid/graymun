@@ -18,7 +18,6 @@
 .submit { min-width: 11rem; margin-top: 1.6rem; }
 .submit:disabled { opacity: .6; cursor: wait; }
 .feedback { padding-block: 1rem; font-size: .75rem; color: var(--muted); }
-.summary:not(:empty) { margin-top: 1rem; color: var(--ink); font-size: .9rem; }
 .feedback a { text-decoration: underline; text-underline-offset: .2em; }
 @media (max-width: 48rem) {
   .form { grid-template-columns: 1fr 1fr; gap: 1.5rem; }

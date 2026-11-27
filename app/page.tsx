@@ -129,7 +129,7 @@ export default function Home() {
         <AssetImage id="A02" sizes="100vw" decorative className={styles.closingMedia} />
         <div className={`${styles.closingCopy} page-width`}>
           <h2 id="closing-title">A little more<br />on your terms.</h2>
-          <ButtonLink href="#stay-search" variant="outline">Find a stay</ButtonLink>
+          <ButtonLink href="/stay" variant="outline">Find a stay</ButtonLink>
         </div>
       </section>
     </main>

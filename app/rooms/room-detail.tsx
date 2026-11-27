@@ -13,7 +13,7 @@ export function RoomDetail({ room }: { room: Room }) {
         <dl className={s.facts}><div><dt>Room size</dt><dd>{room.size} m²</dd></div><div><dt>Guests</dt><dd>1–2 adults</dd></div><div><dt>Nightly rate</dt><dd>{formatUsd(room.nightlyRateCents)}</dd></div></dl>
         <div className={s.section}><h2>Comfort, considered.</h2><ul className={s.amenities}>{room.amenities.map(amenity => <li key={amenity}>{amenity}</li>)}</ul>
           <p>Illustrative USD rate, inclusive of taxes and fees. This is a fictional room category, not live availability.</p>
-          <p style={{ marginTop: "2rem" }}><ButtonLink href="/#stay-search">Find a stay</ButtonLink></p>
+          <p style={{ marginTop: "2rem" }}><ButtonLink href={`/stay?category=${room.slug}`}>Find a stay</ButtonLink></p>
         </div>
       </section>
       <section className={`${s.imageGrid} page-width`} aria-label={`Inside ${room.name}`}>

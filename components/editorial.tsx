@@ -34,7 +34,7 @@ export function StayCta() {
   return (
     <section className={`${styles.stayCta} page-width`}>
       <div><h2>Find your kind of stay.</h2><p>Three room categories. A little more room to be yourself.</p></div>
-      <ButtonLink href="/#stay-search">Find a stay</ButtonLink>
+      <ButtonLink href="/stay">Find a stay</ButtonLink>
     </section>
   );
 }

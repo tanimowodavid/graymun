@@ -19,11 +19,11 @@ The existing Geist font uses `next/font/google`; an uncached build needs access 
 
 ## Current milestone
 
-M4 public pages complete: rooms overview and three detail pages, dining menus, experiences, filterable gallery with keyboard-accessible viewer, about, contact/FAQ and demo privacy/terms. Navigation and footer link to actual pages. Date search still compares rooms on the homepage; demo purchase (M5) remains pending. M4 awaits milestone review. Run `pnpm build` then `pnpm start --port 3100` to review locally at http://localhost:3100.
+M5 demo purchase complete: all 16 approved routes exist. Homepage/stay search validates nonpersonal selections; room choices show discount totals, checkout simulates payment and confirmation ends the journey with explicitly fictional access details. No real money, booking, personal fields, inventory or backend. M5 awaits review before the M6 whole-site audit. Run `pnpm build` then `pnpm start --port 3100` to review locally at http://localhost:3100.
 
 Shared editorial primitives/styles are in `components/editorial.*`; typed room content is in `data/rooms.ts`. Homepage, menu, gallery and FAQ code/styles are colocated with their consumers. Room detail routes share `app/rooms/room-detail.tsx`. The Turbopack CSS rule preserves original extensions so CSS Modules keep their scoped exports.
 
-Date validation tests use Node native TypeScript stripping (verified on Node 24). Search uses local calendar dates and keeps only temporary nonpersonal form state. Discount pricing and inter-route selection transfer are reserved for M5.
+Nine date, pricing and query-validation tests use Node native TypeScript stripping (verified on Node 24). Shared purchase logic/UI lives in `features/stay/`. Validated URLs carry only arrival, nights, adults and category so refresh/direct entry work. Prices are calculated from fixed integer-cent room rates: 10% off for 7–13 nights or 15% for 14–30 nights. No guest records or persistent app storage; confirmation URLs reproduce a fictional presentation state, not a payment record.
 
 ## Visual assets
 
