@@ -6,7 +6,7 @@ Planning completed following the user's scope correction and authorization to up
 Inspect repository and git status; establish tokens, typography, layouts, shared buttons and accessible navigation primitives. Acceptance: responsive shell, consistent brand, relevant checks pass. Do not scaffold unused systems.
 
 ## M2 — Visual direction and assets
-Establish architectural reference and homepage mockup for review; create prioritized asset manifest, source/generate consistent imagery and hero video or poster fallback. Acceptance: approved visual direction, coherent room imagery and media sizing. Do not block all work on optional assets; label placeholders internally.
+Establish homepage mockup for review using ASSETS.md placements and neutral placeholders. The user supplies final photographs, architectural references and video separately; do not generate substitutes, use stock photographs, rename assets or request missing files. Complete and verify the typed asset manifest and poster fallback. Acceptance: approved visual direction and media sizing; delivered imagery is checked when available. Do not block work on undelivered assets; show IDs and filenames in development placeholders. Preserve component structure and layouts when readiness flags are enabled.
 
 ## M3 — Homepage
 Build all approved editorial sections, responsive nav, hero, stay search, footer and CTAs. Acceptance: desktop/mobile review, readable copy, reduced-motion behavior, functional links to implemented routes or clearly tracked pending routes.
