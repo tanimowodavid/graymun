@@ -14,13 +14,13 @@ Large regular-weight Geist headings, generous spacing, sharp rectangles and alte
 
 Checkout uses a quieter light layout with the same typography and buttons. Its emphasis shifts toward dates, the selected room and the complete price. The fictional-hotel disclosure appears throughout the site and beside the simulated payment action.
 
-The project owner supplied forty-one of the fifty-five specified photographs and explicitly authorized generating the fourteen missing images using those photographs as visual references. All fifty-five now appear throughout the site; the supplied files remain unchanged. The hero uses the supplied Executive bedroom poster while video delivery remains pending. [Generation prompts and references](IMAGE_GENERATION.md) record the additions.
+The project owner supplied forty-one of the fifty-five specified photographs and explicitly authorized generating the fourteen missing images using those photographs as visual references. All fifty-five now appear throughout the site; the supplied files remain unchanged. The hero plays the supplied Executive bedroom video, with its matching poster as fallback. [Generation prompts and references](IMAGE_GENERATION.md) record the photograph additions.
 
 ## Media planned as part of the layout
 
 [ASSETS.md](../.planning/ASSETS.md) defines fifty-five unique photographs, their original filenames, page placements, aspect ratios and alternative text. A typed manifest keeps each reused photograph under one ID. A readiness flag determines whether the component renders a placeholder or Next.js Image inside the same reserved frame.
 
-This allows final media to replace placeholders without changing page components or layouts. Development labels identify the expected asset; production placeholders remain neutral and never request an absent file. The future hero video follows the same readiness boundary, with a poster, reduced-motion fallback and pause/play control already implemented.
+This allows final media to replace placeholders without changing page components or layouts. Development labels identify the expected asset; production placeholders remain neutral and never request an absent file. The supplied hero video follows the same readiness boundary, with a poster, reduced-motion fallback and pause/play control.
 
 ## A complete, bounded demonstration
 
@@ -49,6 +49,6 @@ The local production build prerenders all sixteen content routes. Lint, TypeScri
 
 The whole site was reviewed in Chrome at 320, 390, 768, 1024 and 1440px. Checks found no horizontal overflow, collapsed media frames, unresolved links or broken label/description references in the reviewed states. Keyboard verification covers skip navigation, mobile menus and gallery controls. Focus indicators, form borders and text over image areas received a contrast pass.
 
-These are implementation checks, not user-research findings or accessibility certification. No conversion, business-impact, Lighthouse or cross-browser score is claimed. The first image delivery was encoded as actual WebP at unchanged paths and dimensions, reducing its combined source size from 95.3 MB to 7.2 MB. Fourteen authorized generated additions use another 2.0 MB. Actual video playback awaits delivery. A hosted experience has not yet been verified.
+These are implementation checks, not user-research findings or accessibility certification. No conversion, business-impact, Lighthouse or cross-browser score is claimed. The first image delivery was encoded as actual WebP at unchanged paths and dimensions, reducing its combined source size from 95.3 MB to 7.2 MB. Fourteen authorized generated additions use another 2.0 MB. The supplied 4.2 MB video passed Chrome autoplay, pause/resume, looping, responsive sizing, reduced-motion and error-poster checks. Its forward camera movement visibly resets at the loop boundary; the source footage is preserved. A hosted experience has not yet been verified.
 
 The result is a locally verified portfolio implementation ready for review with all fifty-five photographs. [The handoff](../.planning/HANDOFF.md) records the detailed evidence and remaining steps.

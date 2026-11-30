@@ -40,7 +40,7 @@ The build should list all sixteen [approved content routes](../.planning/REQUIRE
 
 ## Media state
 
-The current release candidate includes all 55 photographs: 41 supplied by the owner and 14 generated with explicit approval using the supplied photographs as references. All photograph flags are true. The hero video remains unready and uses its supplied poster. See the inventory in ASSETS.md and prompts in IMAGE_GENERATION.md. Do not enable a flag before the corresponding file exists.
+The current release candidate includes all 55 photographs: 41 supplied by the owner and 14 generated with explicit approval using the supplied photographs as references. All photograph flags are true. The supplied hero video is enabled at its canonical path, with reduced-motion and error-poster fallback. All media are present. The video has a visible framing reset at its loop boundary; its bytes are preserved. See the inventory in ASSETS.md and photograph prompts in IMAGE_GENERATION.md. Do not enable a flag before the corresponding file exists.
 
 When supplied, place each WebP at `public` plus its exact URL from [ASSETS.md](../.planning/ASSETS.md), then enable that manifest entry. The video belongs at `public/videos/executive-hero-loop.mp4`; enable it in `data/hero-media.ts` after delivery. No component, placement or responsive-layout changes are needed. Do not generate substitutes or rename files.
 

@@ -1,8 +1,8 @@
 # GRAY MÜN --- Page-by-page visual asset specification
 
-**Status:** all 55 photographs integrated on 2026-11-30: 41 user-supplied and 14 generated with explicit user authorization using the supplied photographs as references. Hero video remains pending. **Inventory:** 55 unique photographs across 16 routes, plus one future hero video.
+**Status:** all 55 photographs and the user-supplied hero video integrated on 2026-11-30: 41 user-supplied photographs and 14 generated with explicit user authorization using the supplied photographs as references. **Inventory:** 55 unique photographs across 16 routes, plus one hero video.
 
-The delivered files retain their canonical paths and source dimensions. PNG payloads supplied under `.webp` filenames were encoded as actual WebP without renaming. H03, D01, E02, E03, SI05 and E08 have source ratios different from their specified display frames; centered cover crops preserve the layouts. Generated IDs: EX03, EX04, EX05, EX06, SI03, SI04, SI06, F14, F16, F17, E05, E06, E07 and E09. These fill only previously empty slots and preserve the 41 supplied files. Generated outputs use the target 1200×900 or 1500×1000 dimensions. All photograph flags are true; the video flag remains false. Final prompts and reference inputs are recorded in `docs/IMAGE_GENERATION.md`.
+The delivered files retain their canonical paths and source dimensions. PNG payloads supplied under `.webp` filenames were encoded as actual WebP without renaming. H03, D01, E02, E03, SI05 and E08 have source ratios different from their specified display frames; centered cover crops preserve the layouts. Generated IDs: EX03, EX04, EX05, EX06, SI03, SI04, SI06, F14, F16, F17, E05, E06, E07 and E09. These fill only previously empty slots and preserve the 41 supplied files. Generated outputs use the target 1200×900 or 1500×1000 dimensions. All photograph and video flags are true. Final image prompts and reference inputs are recorded in `docs/IMAGE_GENERATION.md`.
 
 ## Agent implementation contract
 
@@ -15,13 +15,13 @@ The delivered files retain their canonical paths and source dimensions. PNG payl
 - Gallery filters: All, Architecture, Rooms, Dining, Facilities, People. Derive categories from asset content. Use original files for tiles and lightbox.
 - Menu dishes below are proposed illustrative content; align menu names with these assets, keep prices in typed data, and do not add ordering. Boutique images showcase the physical space only.
 
-## Hero video (future production)
+## Hero video
 
 - Source/poster: `/images/rooms/executive-hero.webp` (H01).
 - Final path: `/videos/executive-hero-loop.mp4`; optional WebM alternative only if needed.
 - Duration: 10 seconds; muted, seamless subtle movement; slow camera drift and gentle curtain motion, no geometry changes or text. Desktop 16:9 source, responsive cover crop.
 - Render the poster until video exists; provide pause control and reduced-motion fallback. Headline "Stay on your terms." is HTML at bottom-left, not baked into media.
-- Google Flow generation prompt and final source image will be produced later.
+- Delivered: 1280×720 MP4, 10.027 seconds, 4,246,775 bytes. The user upload is preserved under its delivered filename; a byte-identical copy serves the canonical path above. No replacement footage generated. The camera pushes forward, so the loop restarts with a visible framing reset rather than a seamless join. Preserve the supplied footage; this remains a review limitation.
 
 ## Page specifications
 
