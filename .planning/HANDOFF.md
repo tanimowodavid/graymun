@@ -2,6 +2,12 @@
 
 M6 accepted for continuation when the user said "continue." M7 documentation and local deployment preparation complete; awaiting review and explicit authorization for deployment. M7 as a whole remains incomplete until an authorized deployment is verified. All 16 approved routes, all 55 photographs and the supplied hero video are integrated. Original photograph filenames, placements, display ratios and alt text are unchanged; the 41 supplied photographs were not replaced. The video is enabled with a visible framing reset at its loop boundary, preserved for user review.
 
+## Font license audit
+
+- User accepted the site as complete and requested confirmation about paid fonts and remaining deployment. Source scan confirms `Geist` via `next/font/google` is the only loaded webfont; built CSS contains Geist subsets and a local Arial fallback. No purchased font files/imports found. Arial/sans-serif are device-provided fallbacks; no Arial file is redistributed. The GM favicon uses vector paths, not an embedded font.
+- Verified official Google Fonts `ofl/geist/OFL.txt` and Vercel's Geist page: SIL Open Font License 1.1 permits embedding and commercial use without a paid webfont license, subject to its conditions. Retained the full upstream copyright/license at `public/licenses/geist-OFL.txt` and verified HTTP 200 with byte-equivalent text after restarting the local production server. Source: https://raw.githubusercontent.com/google/fonts/main/ofl/geist/OFL.txt . This audit concerns website font files, not typography depicted inside supplied photographs/video.
+- No app, styling or dependency changes; lint/build/tests were not rerun for a license-text/documentation-only update. Previous application/media checks remain applicable. Deployment and verification of the hosted URL are the only remaining implementation-plan steps; no push or deployment authorized by this confirmation request.
+
 ## Supplied hero video
 
 - Found `public/videos/Camera_moving_into_executive_bed…_bbf7c65c.mp4` (4,246,775 bytes). Preserved that upload and copied its unchanged bytes to the canonical `public/videos/executive-hero-loop.mp4`; only the canonical copy is included in this integration commit. Both SHA-256 hashes: `FFF9088C7FCFB31E6A99A0714F39CB72637CC5AF5D35407C37A8D6E998D90740`. The original upload stays untracked alongside the pre-existing starter SVG deletions; do not include these unrelated changes in future commits without reviewing them.

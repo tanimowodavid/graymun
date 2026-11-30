@@ -20,6 +20,7 @@ M6 accepted for continuation through the user's instruction to continue. M7 docu
 | M5.2 | Demo checkout and confirmation | Complete; accepted for continuation. Always-successful valid simulation, duplicate-click protection, conditional imagery and fictional access details |
 | M6.1 | Responsive, accessibility and performance review | Complete; accepted for continuation. Contrast/focus/target polish, cached navigation and dialog cleanup verified; delivered-media checks remain pending |
 | M6.2 | Tests and build verification | Complete. Lint, nine tests, production build and full-site browser audit passed; results and limits in HANDOFF.md |
+| M6.3 | Font license audit | Complete. Only Geist webfonts are configured/built; OFL 1.1 verified against official sources, full copyright/license retained at public/licenses/geist-OFL.txt and HTTP 200 verified. Arial is a system fallback only |
 | M7.1 | README, case study and deployment review | Preparation complete; awaiting review. README, case study, Vercel settings and smoke checks documented; Node 24.x declared; frozen install/lint/nine tests/build pass |
 | M7.2 | Authorized deployment and hosted verification | Pending explicit deployment authorization; repository push/publication also requires separate approval |
 

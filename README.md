@@ -26,6 +26,8 @@ pnpm start --port 3100
 
 The existing Geist font uses `next/font/google`; an uncached build needs access to Google Fonts. No browser font request is needed once built.
 
+Geist is licensed under SIL Open Font License 1.1, permitting commercial website use without a paid font license. Its copyright and full license are retained in [public/licenses/geist-OFL.txt](public/licenses/geist-OFL.txt). Arial is a system fallback only; no Arial font files are bundled.
+
 ## Experience
 
 | Routes | Purpose |
