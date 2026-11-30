@@ -2,6 +2,12 @@
 
 M6 accepted for continuation when the user said "continue." M7 documentation and local deployment preparation complete; awaiting review and explicit authorization for deployment. M7 as a whole remains incomplete until an authorized deployment is verified. All 16 approved routes, all 55 photographs and the supplied hero video are integrated. Original photograph filenames, placements, display ratios and alt text are unchanged; the 41 supplied photographs were not replaced. The video is enabled with a visible framing reset at its loop boundary, preserved for user review.
 
+## Personal portfolio brief
+
+- Added root `brief.md` at the user's explicit request for comprehensive material for their personal software-engineering portfolio. Includes a project overview, contribution summary, product journey, visual direction, architecture, date/pricing/query validation, duplicate-action protection, cached navigation fixes, media integration, accessibility, recorded testing, scope/tradeoffs, outcome and short project-card copy/tags.
+- Reviewed against current package versions, implemented stay helpers/checkout/skip link and recorded browser/test/media evidence. Distinguishes a frontend purchase simulation from authoritative booking/payment infrastructure; no invented client results, performance scores, accessibility certification, live URL or deployment claims. Media provenance and visible loop reset are represented accurately.
+- Documentation-only work: checked Markdown structure, file content and Git whitespace/diff; application tests/build were not rerun. No push or deployment performed.
+
 ## Font license audit
 
 - User accepted the site as complete and requested confirmation about paid fonts and remaining deployment. Source scan confirms `Geist` via `next/font/google` is the only loaded webfont; built CSS contains Geist subsets and a local Arial fallback. No purchased font files/imports found. Arial/sans-serif are device-provided fallbacks; no Arial file is redistributed. The GM favicon uses vector paths, not an embedded font.
