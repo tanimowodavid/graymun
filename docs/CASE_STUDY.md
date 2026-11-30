@@ -14,7 +14,7 @@ Large regular-weight Geist headings, generous spacing, sharp rectangles and alte
 
 Checkout uses a quieter light layout with the same typography and buttons. Its emphasis shifts toward dates, the selected room and the complete price. The fictional-hotel disclosure appears throughout the site and beside the simulated payment action.
 
-The project owner supplied forty-one of the fifty-five specified photographs. These now appear throughout the site; the fourteen undelivered photographs retain neutral monochrome placeholders. The hero uses the supplied Executive bedroom poster while video delivery remains pending.
+The project owner supplied forty-one of the fifty-five specified photographs and explicitly authorized generating the fourteen missing images using those photographs as visual references. All fifty-five now appear throughout the site; the supplied files remain unchanged. The hero uses the supplied Executive bedroom poster while video delivery remains pending. [Generation prompts and references](IMAGE_GENERATION.md) record the additions.
 
 ## Media planned as part of the layout
 
@@ -49,6 +49,6 @@ The local production build prerenders all sixteen content routes. Lint, TypeScri
 
 The whole site was reviewed in Chrome at 320, 390, 768, 1024 and 1440px. Checks found no horizontal overflow, collapsed media frames, unresolved links or broken label/description references in the reviewed states. Keyboard verification covers skip navigation, mobile menus and gallery controls. Focus indicators, form borders and text over image areas received a contrast pass.
 
-These are implementation checks, not user-research findings or accessibility certification. No conversion, business-impact, Lighthouse or cross-browser score is claimed. The first image delivery was encoded as actual WebP at unchanged paths and dimensions, reducing its combined source size from 95.3 MB to 7.2 MB. Checks for the remaining media and actual video playback await delivery. A hosted experience has not yet been verified.
+These are implementation checks, not user-research findings or accessibility certification. No conversion, business-impact, Lighthouse or cross-browser score is claimed. The first image delivery was encoded as actual WebP at unchanged paths and dimensions, reducing its combined source size from 95.3 MB to 7.2 MB. Fourteen authorized generated additions use another 2.0 MB. Actual video playback awaits delivery. A hosted experience has not yet been verified.
 
-The result is a locally verified portfolio implementation ready for review with the first image delivery. [The handoff](../.planning/HANDOFF.md) records the detailed evidence and remaining steps.
+The result is a locally verified portfolio implementation ready for review with all fifty-five photographs. [The handoff](../.planning/HANDOFF.md) records the detailed evidence and remaining steps.

@@ -167,28 +167,28 @@ export const assets: Record<AssetId, VisualAsset> = {
     "url": "/images/rooms/executive-bed-detail.webp",
     "aspectRatio": "4 / 3",
     "alt": "King bed with white linen and warm bedside lighting.",
-    "ready": false
+    "ready": true
   },
   "EX04": {
     "id": "EX04",
     "url": "/images/rooms/executive-window-view.webp",
     "aspectRatio": "3 / 2",
     "alt": "City skyline viewed through the room window.",
-    "ready": false
+    "ready": true
   },
   "EX05": {
     "id": "EX05",
     "url": "/images/rooms/executive-lounge.webp",
     "aspectRatio": "3 / 2",
     "alt": "Lounge chair beside the city-facing window.",
-    "ready": false
+    "ready": true
   },
   "EX06": {
     "id": "EX06",
     "url": "/images/rooms/executive-jacuzzi.webp",
     "aspectRatio": "4 / 3",
     "alt": "Jacuzzi tub in a stone bathroom.",
-    "ready": false
+    "ready": true
   },
   "SI01": {
     "id": "SI01",
@@ -209,14 +209,14 @@ export const assets: Record<AssetId, VisualAsset> = {
     "url": "/images/rooms/signature-bed-detail.webp",
     "aspectRatio": "4 / 3",
     "alt": "King bed with white linen and warm bedside lighting.",
-    "ready": false
+    "ready": true
   },
   "SI04": {
     "id": "SI04",
     "url": "/images/rooms/signature-window-view.webp",
     "aspectRatio": "3 / 2",
     "alt": "City skyline viewed through the room window.",
-    "ready": false
+    "ready": true
   },
   "SI05": {
     "id": "SI05",
@@ -230,7 +230,7 @@ export const assets: Record<AssetId, VisualAsset> = {
     "url": "/images/rooms/signature-jacuzzi.webp",
     "aspectRatio": "4 / 3",
     "alt": "Jacuzzi tub in a stone bathroom.",
-    "ready": false
+    "ready": true
   },
   "D03": {
     "id": "D03",
@@ -328,7 +328,7 @@ export const assets: Record<AssetId, VisualAsset> = {
     "url": "/images/dining/menu/cheesecake.webp",
     "aspectRatio": "4 / 3",
     "alt": "Slice of cheesecake with fruit.",
-    "ready": false
+    "ready": true
   },
   "F15": {
     "id": "F15",
@@ -342,35 +342,35 @@ export const assets: Record<AssetId, VisualAsset> = {
     "url": "/images/dining/menu/pastry.webp",
     "aspectRatio": "4 / 3",
     "alt": "Fresh croissant on a ceramic plate.",
-    "ready": false
+    "ready": true
   },
   "F17": {
     "id": "F17",
     "url": "/images/dining/menu/juice.webp",
     "aspectRatio": "4 / 3",
     "alt": "Glass of fresh orange juice.",
-    "ready": false
+    "ready": true
   },
   "E05": {
     "id": "E05",
     "url": "/images/experiences/fitness-detail.webp",
     "aspectRatio": "4 / 3",
     "alt": "Dumbbells and mats in the fitness studio.",
-    "ready": false
+    "ready": true
   },
   "E06": {
     "id": "E06",
     "url": "/images/experiences/boutique-detail.webp",
     "aspectRatio": "4 / 3",
     "alt": "Shirts and knitwear displayed on boutique shelves.",
-    "ready": false
+    "ready": true
   },
   "E07": {
     "id": "E07",
     "url": "/images/experiences/housekeeping.webp",
     "aspectRatio": "3 / 2",
     "alt": "Housekeeping staff arranging fresh bed linen.",
-    "ready": false
+    "ready": true
   },
   "E08": {
     "id": "E08",
@@ -384,7 +384,7 @@ export const assets: Record<AssetId, VisualAsset> = {
     "url": "/images/experiences/parking.webp",
     "aspectRatio": "3 / 2",
     "alt": "Covered hotel parking area with marked bays.",
-    "ready": false
+    "ready": true
   },
   "A03": {
     "id": "A03",

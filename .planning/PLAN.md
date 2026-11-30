@@ -8,6 +8,8 @@ Inspect repository and git status; establish tokens, typography, layouts, shared
 ## M2 — Visual direction and assets
 Establish homepage mockup for review using ASSETS.md placements and neutral placeholders. The user supplies final photographs, architectural references and video separately; do not generate substitutes, use stock photographs, rename assets or request missing files. Complete and verify the typed asset manifest and poster fallback. Acceptance: approved visual direction and media sizing; delivered imagery is checked when available. Do not block work on undelivered assets; show IDs and filenames in development placeholders. Preserve component structure and layouts when readiness flags are enabled.
 
+2026-11-30 media exception: the user explicitly authorized generating only the 14 missing photographs using their supplied images as references (D15). Preserve all 41 supplied files and the canonical paths, placements and layouts. Video remains separately supplied.
+
 ## M3 — Homepage
 Build all approved editorial sections, responsive nav, hero, stay search, footer and CTAs. Acceptance: desktop/mobile review, readable copy, reduced-motion behavior, functional links to implemented routes or clearly tracked pending routes.
 

@@ -1,8 +1,8 @@
 # GRAY MÜN --- Page-by-page visual asset specification
 
-**Status:** 41 user-supplied photographs integrated on 2026-11-30; 14 photographs and hero video pending. **Inventory:** 55 unique photographs across 16 routes, plus one future hero video.
+**Status:** all 55 photographs integrated on 2026-11-30: 41 user-supplied and 14 generated with explicit user authorization using the supplied photographs as references. Hero video remains pending. **Inventory:** 55 unique photographs across 16 routes, plus one future hero video.
 
-The delivered files retain their canonical paths and source dimensions. PNG payloads supplied under `.webp` filenames were encoded as actual WebP without renaming. H03, D01, E02, E03, SI05 and E08 have source ratios different from their specified display frames; centered cover crops preserve the layouts. Undelivered IDs: EX03, EX04, EX05, EX06, SI03, SI04, SI06, F14, F16, F17, E05, E06, E07 and E09. Their readiness flags and the video flag remain false.
+The delivered files retain their canonical paths and source dimensions. PNG payloads supplied under `.webp` filenames were encoded as actual WebP without renaming. H03, D01, E02, E03, SI05 and E08 have source ratios different from their specified display frames; centered cover crops preserve the layouts. Generated IDs: EX03, EX04, EX05, EX06, SI03, SI04, SI06, F14, F16, F17, E05, E06, E07 and E09. These fill only previously empty slots and preserve the 41 supplied files. Generated outputs use the target 1200×900 or 1500×1000 dimensions. All photograph flags are true; the video flag remains false. Final prompts and reference inputs are recorded in `docs/IMAGE_GENERATION.md`.
 
 ## Agent implementation contract
 
@@ -1148,4 +1148,4 @@ Text-only fictional concept terms; no photography.
 
 ## Scope and verification
 
-No substitute images have been generated or sourced by the implementation agent. The first user delivery is integrated through manifest readiness flags with unchanged components and layouts. Verify every manifest entry, conditional room image and gallery reuse when further media arrives.
+The user explicitly authorized generation of the 14 missing photographs after supplying the first 41. Those 14 were generated with the built-in image tool using the supplied photographs as references; none of the 41 supplied files were replaced. All 55 images use canonical paths, manifest readiness flags and unchanged components/layouts. No stock imagery was sourced.

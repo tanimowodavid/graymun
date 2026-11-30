@@ -1,6 +1,6 @@
 # Task tracker
 
-M6 accepted for continuation through the user's instruction to continue. M7 documentation and local deployment preparation are complete and ready for review; deployment and hosted verification remain pending explicit authorization. ASSETS.md is canonical; the first 41 user-supplied photographs are integrated, with 14 photographs and video still pending.
+M6 accepted for continuation through the user's instruction to continue. M7 documentation and local deployment preparation are complete and ready for review; deployment and hosted verification remain pending explicit authorization. All 55 canonical photographs are integrated: 41 user-supplied and 14 generated with explicit authorization using supplied references. Video remains pending.
 
 | ID | Task | Status |
 |---|---|---|
@@ -10,6 +10,7 @@ M6 accepted for continuation through the user's instruction to continue. M7 docu
 | M2.1 | Homepage mockup and visual direction review | Complete; accepted for continuation |
 | M2.2 | Prioritized imagery, hero media and asset manifest | Placeholder work complete: 55 manifest entries, all 18 homepage placements verified; final media supplied separately by user |
 | M2.3 | Integrate delivered photographs | First delivery complete; ready for review. 41 canonical files encoded as WebP and enabled without layout changes; lint/nine tests/build and 44 desktop/mobile route-state checks pass. Remaining 14 photographs/video retain placeholders/poster |
+| M2.4 | Generate missing photographs using supplied references | Complete; ready for review. All 14 generated, optimized and enabled at canonical paths; 41 supplied files unchanged. Lint/build and 44 desktop/mobile route-state checks pass, all 55 images load; prompts/references documented |
 | M3.1 | Homepage and navigation | Complete; accepted for continuation |
 | M4.1 | Rooms overview and details | Complete; accepted for continuation |
 | M4.2 | Dining, experiences and gallery | Complete; accepted for continuation |
