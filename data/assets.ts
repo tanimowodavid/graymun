@@ -13,154 +13,154 @@ export const assets: Record<AssetId, VisualAsset> = {
     "url": "/images/rooms/executive-hero.webp",
     "aspectRatio": "16 / 9",
     "alt": "Executive bedroom with a king bed and city skyline at dusk.",
-    "ready": false
+    "ready": true
   },
   "H02": {
     "id": "H02",
     "url": "/images/hotel/lobby-wide.webp",
     "aspectRatio": "3 / 2",
     "alt": "Sunlit hotel lobby with stone reception desk and lounge seating.",
-    "ready": false
+    "ready": true
   },
   "R01": {
     "id": "R01",
     "url": "/images/rooms/essential-overview.webp",
     "aspectRatio": "4 / 3",
     "alt": "Essential room with king bed and dedicated desk.",
-    "ready": false
+    "ready": true
   },
   "R02": {
     "id": "R02",
     "url": "/images/rooms/executive-overview.webp",
     "aspectRatio": "4 / 3",
     "alt": "Executive room with king bed, lounge chair and city view.",
-    "ready": false
+    "ready": true
   },
   "R03": {
     "id": "R03",
     "url": "/images/rooms/signature-overview.webp",
     "aspectRatio": "4 / 3",
     "alt": "Signature suite with separate living area and panoramic windows.",
-    "ready": false
+    "ready": true
   },
   "H03": {
     "id": "H03",
     "url": "/images/hotel/arrival-card.webp",
     "aspectRatio": "3 / 2",
     "alt": "Charcoal room card resting on white bed linen.",
-    "ready": false
+    "ready": true
   },
   "D01": {
     "id": "D01",
     "url": "/images/dining/restaurant-wide.webp",
     "aspectRatio": "3 / 2",
     "alt": "Hotel restaurant with warm lighting and city-facing tables.",
-    "ready": false
+    "ready": true
   },
   "D02": {
     "id": "D02",
     "url": "/images/dining/cafe-wide.webp",
     "aspectRatio": "4 / 3",
     "alt": "Quiet café with a stone counter and window seating.",
-    "ready": false
+    "ready": true
   },
   "E01": {
     "id": "E01",
     "url": "/images/experiences/pool-wide.webp",
     "aspectRatio": "3 / 2",
     "alt": "Indoor pool surrounded by limestone and lounge chairs.",
-    "ready": false
+    "ready": true
   },
   "E02": {
     "id": "E02",
     "url": "/images/experiences/fitness-wide.webp",
     "aspectRatio": "4 / 3",
     "alt": "Compact fitness studio with cardio equipment and weights.",
-    "ready": false
+    "ready": true
   },
   "E03": {
     "id": "E03",
     "url": "/images/experiences/boutique-wide.webp",
     "aspectRatio": "4 / 3",
     "alt": "Hotel boutique with tailored and casual clothing on display.",
-    "ready": false
+    "ready": true
   },
   "A01": {
     "id": "A01",
     "url": "/images/hotel/staff-concierge.webp",
     "aspectRatio": "3 / 2",
     "alt": "Reception staff member at the hotel desk.",
-    "ready": false
+    "ready": true
   },
   "A02": {
     "id": "A02",
     "url": "/images/hotel/exterior-dusk.webp",
     "aspectRatio": "16 / 9",
     "alt": "Concrete and glass hotel exterior at dusk.",
-    "ready": false
+    "ready": true
   },
   "EX02": {
     "id": "EX02",
     "url": "/images/rooms/executive-bathroom.webp",
     "aspectRatio": "4 / 3",
     "alt": "Stone bathroom with rainfall shower and jacuzzi tub.",
-    "ready": false
+    "ready": true
   },
   "E04": {
     "id": "E04",
     "url": "/images/experiences/pool-detail.webp",
     "aspectRatio": "4 / 3",
     "alt": "Poolside loungers and folded towels.",
-    "ready": false
+    "ready": true
   },
   "F07": {
     "id": "F07",
     "url": "/images/dining/menu/salmon.webp",
     "aspectRatio": "4 / 3",
     "alt": "Seared salmon with greens and potatoes.",
-    "ready": false
+    "ready": true
   },
   "A04": {
     "id": "A04",
     "url": "/images/hotel/architecture-detail.webp",
     "aspectRatio": "4 / 3",
     "alt": "Walnut and limestone architectural details in daylight.",
-    "ready": false
+    "ready": true
   },
   "ES01": {
     "id": "ES01",
     "url": "/images/rooms/essential-workspace.webp",
     "aspectRatio": "4 / 3",
     "alt": "Dedicated workspace with desk, chair and task lighting.",
-    "ready": false
+    "ready": true
   },
   "ES02": {
     "id": "ES02",
     "url": "/images/rooms/essential-bathroom.webp",
     "aspectRatio": "4 / 3",
     "alt": "Stone bathroom with rainfall shower.",
-    "ready": false
+    "ready": true
   },
   "ES03": {
     "id": "ES03",
     "url": "/images/rooms/essential-bed-detail.webp",
     "aspectRatio": "4 / 3",
     "alt": "King bed with white linen and warm bedside lighting.",
-    "ready": false
+    "ready": true
   },
   "ES04": {
     "id": "ES04",
     "url": "/images/rooms/essential-window-view.webp",
     "aspectRatio": "3 / 2",
     "alt": "City skyline viewed through the room window.",
-    "ready": false
+    "ready": true
   },
   "EX01": {
     "id": "EX01",
     "url": "/images/rooms/executive-workspace.webp",
     "aspectRatio": "4 / 3",
     "alt": "Dedicated workspace with desk, chair and task lighting.",
-    "ready": false
+    "ready": true
   },
   "EX03": {
     "id": "EX03",
@@ -195,14 +195,14 @@ export const assets: Record<AssetId, VisualAsset> = {
     "url": "/images/rooms/signature-workspace.webp",
     "aspectRatio": "4 / 3",
     "alt": "Dedicated workspace with desk, chair and task lighting.",
-    "ready": false
+    "ready": true
   },
   "SI02": {
     "id": "SI02",
     "url": "/images/rooms/signature-bathroom.webp",
     "aspectRatio": "4 / 3",
     "alt": "Stone bathroom with rainfall shower and jacuzzi tub.",
-    "ready": false
+    "ready": true
   },
   "SI03": {
     "id": "SI03",
@@ -223,7 +223,7 @@ export const assets: Record<AssetId, VisualAsset> = {
     "url": "/images/rooms/signature-lounge.webp",
     "aspectRatio": "3 / 2",
     "alt": "Separate suite living room.",
-    "ready": false
+    "ready": true
   },
   "SI06": {
     "id": "SI06",
@@ -237,91 +237,91 @@ export const assets: Record<AssetId, VisualAsset> = {
     "url": "/images/dining/chef-kitchen.webp",
     "aspectRatio": "3 / 2",
     "alt": "Chef plating a dish in the hotel kitchen.",
-    "ready": false
+    "ready": true
   },
   "F01": {
     "id": "F01",
     "url": "/images/dining/menu/breakfast-eggs.webp",
     "aspectRatio": "4 / 3",
     "alt": "Eggs, toast, mushrooms and grilled tomatoes.",
-    "ready": false
+    "ready": true
   },
   "F02": {
     "id": "F02",
     "url": "/images/dining/menu/breakfast-pancakes.webp",
     "aspectRatio": "4 / 3",
     "alt": "Pancakes with berries and yogurt.",
-    "ready": false
+    "ready": true
   },
   "F03": {
     "id": "F03",
     "url": "/images/dining/menu/breakfast-fruit.webp",
     "aspectRatio": "4 / 3",
     "alt": "Fresh seasonal fruit and granola bowl.",
-    "ready": false
+    "ready": true
   },
   "F04": {
     "id": "F04",
     "url": "/images/dining/menu/jollof-chicken.webp",
     "aspectRatio": "4 / 3",
     "alt": "Jollof rice with grilled chicken and plantain.",
-    "ready": false
+    "ready": true
   },
   "F05": {
     "id": "F05",
     "url": "/images/dining/menu/pepper-soup.webp",
     "aspectRatio": "4 / 3",
     "alt": "Bowl of regional pepper soup with herbs.",
-    "ready": false
+    "ready": true
   },
   "F06": {
     "id": "F06",
     "url": "/images/dining/menu/grilled-fish.webp",
     "aspectRatio": "4 / 3",
     "alt": "Grilled fish with vegetables and rice.",
-    "ready": false
+    "ready": true
   },
   "F08": {
     "id": "F08",
     "url": "/images/dining/menu/steak.webp",
     "aspectRatio": "4 / 3",
     "alt": "Grilled steak with roasted vegetables.",
-    "ready": false
+    "ready": true
   },
   "F09": {
     "id": "F09",
     "url": "/images/dining/menu/pasta.webp",
     "aspectRatio": "4 / 3",
     "alt": "Pasta with tomato sauce and basil.",
-    "ready": false
+    "ready": true
   },
   "F10": {
     "id": "F10",
     "url": "/images/dining/menu/salad.webp",
     "aspectRatio": "4 / 3",
     "alt": "Fresh mixed salad with avocado and vegetables.",
-    "ready": false
+    "ready": true
   },
   "F11": {
     "id": "F11",
     "url": "/images/dining/menu/sandwich.webp",
     "aspectRatio": "4 / 3",
     "alt": "Toasted chicken sandwich with salad.",
-    "ready": false
+    "ready": true
   },
   "F12": {
     "id": "F12",
     "url": "/images/dining/menu/soup.webp",
     "aspectRatio": "4 / 3",
     "alt": "Creamy vegetable soup with bread.",
-    "ready": false
+    "ready": true
   },
   "F13": {
     "id": "F13",
     "url": "/images/dining/menu/chocolate-dessert.webp",
     "aspectRatio": "4 / 3",
     "alt": "Chocolate dessert with berries.",
-    "ready": false
+    "ready": true
   },
   "F14": {
     "id": "F14",
@@ -335,7 +335,7 @@ export const assets: Record<AssetId, VisualAsset> = {
     "url": "/images/dining/menu/coffee.webp",
     "aspectRatio": "4 / 3",
     "alt": "Cup of coffee on a stone café table.",
-    "ready": false
+    "ready": true
   },
   "F16": {
     "id": "F16",
@@ -377,7 +377,7 @@ export const assets: Record<AssetId, VisualAsset> = {
     "url": "/images/experiences/laundry.webp",
     "aspectRatio": "4 / 3",
     "alt": "Pressed shirts and folded towels on a service counter.",
-    "ready": false
+    "ready": true
   },
   "E09": {
     "id": "E09",
@@ -391,7 +391,7 @@ export const assets: Record<AssetId, VisualAsset> = {
     "url": "/images/hotel/staff-team.webp",
     "aspectRatio": "3 / 2",
     "alt": "Hotel staff in charcoal uniforms standing in the lobby.",
-    "ready": false
+    "ready": true
   }
 };
 

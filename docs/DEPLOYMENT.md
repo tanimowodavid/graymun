@@ -40,7 +40,7 @@ The build should list all sixteen [approved content routes](../.planning/REQUIRE
 
 ## Media state
 
-The current release candidate intentionally uses placeholders. All fifty-five photograph readiness flags and the hero video flag are false. Do not enable a flag before the corresponding original file exists.
+The current release candidate includes 41 user-supplied photographs. Fourteen photograph entries and the hero video remain unready and retain their placeholder/poster behavior. See the delivery inventory in ASSETS.md. Do not enable a flag before the corresponding original file exists.
 
 When supplied, place each WebP at `public` plus its exact URL from [ASSETS.md](../.planning/ASSETS.md), then enable that manifest entry. The video belongs at `public/videos/executive-hero-loop.mp4`; enable it in `data/hero-media.ts` after delivery. No component, placement or responsive-layout changes are needed. Do not generate substitutes or rename files.
 

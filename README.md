@@ -4,7 +4,7 @@ A fictional premium hotel portfolio concept built with Next.js App Router, React
 
 **Stay on your terms.** Sixteen routes combine an architectural editorial site with a short demonstration: choose dates and a room, review the total, simulate payment, and view an explicitly fictional confirmation.
 
-Implementation and local verification are complete. Final photography/video and an authorized deployment remain pending. See the [case study](docs/CASE_STUDY.md), [deployment guide](docs/DEPLOYMENT.md) and [verification handoff](.planning/HANDOFF.md).
+Implementation and local verification are complete. Forty-one of the fifty-five specified photographs are integrated; fourteen photographs, the hero video and an authorized deployment remain pending. See the [case study](docs/CASE_STUDY.md), [deployment guide](docs/DEPLOYMENT.md) and [verification handoff](.planning/HANDOFF.md).
 
 ## Development
 
@@ -55,7 +55,9 @@ The shared skip link focuses the visible main landmark without adding fragment h
 
 To deliver a photograph, put the original named WebP at `public` + its manifest URL, then set that entry's `ready` flag to true. Keep the existing ID, URL, alt text and source ratio. The component switches to Next.js Image with responsive sizes, a centered cover crop and unchanged layout. Callers choose display placement/crop through the container; only main heroes should receive priority. Reused assets share one entry and file.
 
-Video readiness lives in `data/hero-media.ts`. After `/videos/executive-hero-loop.mp4` is delivered at its original path, enable its flag. The hero then supports muted inline looping playback, pause/play, a reduced-motion poster fallback and video-error fallback without layout changes. While unready, it creates no video element or request. Real playback and final media crops await delivery. Final photographs and video are provided by the user; do not generate or source substitutes.
+The first delivery contains 41 photographs, enabled in the manifest and encoded as WebP under their original filenames. The remaining 14 entries retain placeholders. Source dimensions are preserved; display frames retain the canonical ratios with centered cover crops.
+
+Video readiness lives in `data/hero-media.ts`. After `/videos/executive-hero-loop.mp4` is delivered at its original path, enable its flag. The hero then supports muted inline looping playback, pause/play, a reduced-motion poster fallback and video-error fallback without layout changes. While unready, it creates no video element or request. Real playback and the remaining media checks await delivery. Final photographs and video are provided by the user; do not generate or source substitutes.
 
 Read `AGENTS.md` and `.planning/` before continuing. Complete and review one milestone at a time; do not push or deploy without authorization.
 
